@@ -1,3 +1,7 @@
+.. image:: https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/brand/mark.svg
+   :alt: Lemche.NET Ansible
+   :width: 96
+
 Ansible LDIF filter
 ===================
 
