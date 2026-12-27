@@ -1,4 +1,4 @@
-.. image:: https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/brand/mark.svg
+.. image:: https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/branding-kit/logos/svg/icon-terminal-chevron.svg
    :alt: Lemche.NET Ansible
    :width: 96
 
