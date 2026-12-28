@@ -62,8 +62,8 @@ class FilterModule(object):
     @classmethod
     def to_ldif(cls, data):
         """Convert list of dictionary to LDIF."""
-        """See https://github.com/atterdag/ansible-filters-ldif for how to
-           format dictionary.
+        """See https://github.com/LemcheNET-Ansible/ansible-filters-ldif for
+           how to format dictionary.
         """
         if isinstance(data, list):
             try:
