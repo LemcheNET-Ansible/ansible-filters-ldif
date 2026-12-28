@@ -14,13 +14,13 @@ setuptools.setup(
     long_description_content_type='text/x-rst',
     author='Valdemar Lemche',
     author_email='valdmar@lemche.net',
-    url='https://github.com/atterdag/ansible-filters-ldif',
+    url='https://github.com/LemcheNET-Ansible/ansible-filters-ldif',
     packages=[],
     license='GPLv3+',
     project_urls={
-        'Bug Tracker': 'https://github.com/atterdag/ansible-filters-ldif/issues',  # noqa: E501
-        'Documentation': 'https://github.com/atterdag/ansible-filters-ldif/blob/master/README.rst',  # noqa: E501
-        'Source Code': 'https://github.com/atterdag/ansible-filters-ldif',  # noqa: E501
+        'Bug Tracker': 'https://github.com/LemcheNET-Ansible/ansible-filters-ldif/issues',  # noqa: E501
+        'Documentation': 'https://github.com/LemcheNET-Ansible/ansible-filters-ldif/blob/master/README.rst',  # noqa: E501
+        'Source Code': 'https://github.com/LemcheNET-Ansible/ansible-filters-ldif',  # noqa: E501
     },
     py_modules=[
         "ansible/plugins/filter/ldif",

@@ -29,7 +29,7 @@ Install this Ansible Filter:
 
 ::
 
-  ansible-galaxy install 'git+https://github.com/atterdag/ansible-filters-ldif.git'
+  ansible-galaxy install 'git+https://github.com/LemcheNET-Ansible/ansible-filters-ldif.git'
 
 ..
 
