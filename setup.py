@@ -13,7 +13,7 @@ setuptools.setup(
     long_description=LONG_DESCRIPTION,
     long_description_content_type='text/x-rst',
     author='Valdemar Lemche',
-    author_email='valdmar@lemche.net',
+    author_email='valdemar@lemche.net',
     url='https://github.com/LemcheNET-Ansible/ansible-filters-ldif',
     packages=[],
     license='GPLv3+',
