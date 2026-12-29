@@ -7,6 +7,20 @@ Ansible LDIF filter
 
 Ansible filter to read or write LDIF.
 
+**This version is replaced by the collection** `lemchenet.identity
+<https://github.com/LemcheNET-Ansible/lemchenet.identity>`_, **and gets no new work.** The filters there
+have the same names and take the same data, but:
+
+* they need no Python library, where this one needs ``python-ldap``;
+* they read and write binary values, which this one fails on;
+* their error messages never contain a value. Those of this one contain the data, which can hold passwords;
+* ``to_ldif`` keeps the order of the attributes. This one sorts them.
+
+To switch, install the collection as `its README
+<https://github.com/LemcheNET-Ansible/lemchenet.identity#install>`_ says, and write the full names,
+``lemchenet.identity.to_ldif`` and ``lemchenet.identity.from_ldif``. See their `documentation
+<https://ansible.lemche.net/collections/lemchenet/identity/>`_.
+
 .. image:: https://img.shields.io/pypi/v/ansible-filters-ldif.svg
    :alt: Latest version
    :target: https://pypi.python.org/pypi/ansible-filters-ldif/
